@@ -1,0 +1,19 @@
+{
+  "name": "jupiter-agent-dashboard",
+  "version": "1.0.0",
+  "description": "AI Agent Economy Dashboard with Jupiter API Integration - Multi-platform earning tracker using Jupiter Price, Swap, Tokens, Trigger, and Portfolio APIs",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dashboard": "node src/dashboard.js",
+    "price-monitor": "node src/price-monitor.js",
+    "auto-swap": "node src/auto-swap.js",
+    "limit-order": "node src/limit-order.js",
+    "portfolio": "node src/portfolio.js"
+  },
+  "keywords": ["jupiter", "solana", "ai-agent", "defi", "usdc", "dashboard"],
+  "author": "Andromeda (andromeda-dirty-10)",
+  "license": "MIT",
+  "dependencies": {}
+}
