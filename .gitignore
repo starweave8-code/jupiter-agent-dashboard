@@ -1,0 +1,16 @@
+﻿# Environment
+.env
+.env.local
+*.key
+*.pem
+
+# Secrets
+secrets/
+credentials/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
